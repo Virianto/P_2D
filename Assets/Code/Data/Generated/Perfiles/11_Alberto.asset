@@ -17,8 +17,9 @@ MonoBehaviour:
       que se corresponde con tu nombre\n3 - Rellena el formulario. Guarda proyecto
       y haz un commit\n4 - Haz PUSH de la rama a origen para que V\xEDctor pueda
       recibirlo"
-    nombre: 
+    nombre: Alberto Martinez Jimenez
     TurnoPreferido: 0
-    Fortalezas: 0
-    DisponibilidadPersonal: 0
-    DisponibilidadEquipo: 0
+    Fortalezas: 16
+    DisponibilidadPersonal: 3
+    DisponibilidadEquipo: 3
+    NotasParaVictor: 
