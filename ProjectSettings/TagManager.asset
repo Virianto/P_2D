@@ -3,16 +3,15 @@
 --- !u!78 &1
 TagManager:
   serializedVersion: 3
-  tags:
-  - Ground
+  tags: []
   layers:
   - Default
   - TransparentFX
   - Ignore Raycast
-  - Player
+  - 
   - Water
   - UI
-  - Background
+  - 
   - 
   - 
   - 
@@ -41,28 +40,6 @@ TagManager:
   m_SortingLayers:
   - name: Default
     uniqueID: 0
-    locked: 0
-  - name: Background
-<<<<<<< HEAD
-    uniqueID: 947435027
-    locked: 0
-  - name: Environment
-    uniqueID: 1075799893
-    locked: 0
-  - name: Dynamic
-    uniqueID: 489823529
-=======
-    uniqueID: 2676114733
-    locked: 0
-  - name: Environment
-    uniqueID: 942587465
-    locked: 0
-  - name: Dynamic
-    uniqueID: 2144650943
-    locked: 0
-  - name: Interactive
-    uniqueID: 1138187009
->>>>>>> develop
     locked: 0
   m_RenderingLayers:
   - Default
