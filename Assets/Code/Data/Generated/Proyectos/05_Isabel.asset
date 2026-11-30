@@ -17,9 +17,12 @@ MonoBehaviour:
       que se corresponde con tu nombre\n3 - Rellena el formulario. Guarda proyecto
       y haz un commit\n4 - Haz PUSH de la rama a origen para que V\xEDctor pueda
       recibirlo"
-    Proyecto: 
+    Proyecto: Working Progress
     Tipo: 0
-    DescripcionBreve: 
-    DesarrolloEnSolitario: 0
+    DescripcionBreve: "Un juego 2D multijugador local (uno juega con el WASD y el
+      otro con las flechas) de plataformas y puzzles. 2 personajes, cada uno de un
+      elemento (como fuego/agua) y jugar con la capacidad que da esa mec\xE1nica
+      de morir y pasar por zonas seg\xFAn el elemento de cada uno."
+    DesarrolloEnSolitario: 1
     PosiblesColaboraciones: []
     NotasParaVictor: 
