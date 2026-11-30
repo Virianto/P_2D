@@ -1,5 +1,13 @@
 fileFormatVersion: 2
+<<<<<<< HEAD
+<<<<<<<< HEAD:Assets/_Scenes/LightingAndPlayerInputTest_1.unity.meta
+guid: c1f01d69df716c245891950152db7dba
+========
+guid: 7f3f9a0d586d8d1408705c4692b7110e
+>>>>>>>> develop:Assets/_Scenes/InteractorExamples.unity.meta
+=======
 guid: b0529d281a5926a4daf771553cf7da22
+>>>>>>> develop
 DefaultImporter:
   externalObjects: {}
   userData: 
