@@ -17,8 +17,10 @@ MonoBehaviour:
       que se corresponde con tu nombre\n3 - Rellena el formulario. Guarda proyecto
       y haz un commit\n4 - Haz PUSH de la rama a origen para que V\xEDctor pueda
       recibirlo"
-    Proyecto: 
-    Tipo: 0
-    DescripcionBreve: 
+    Proyecto: Juego RTS
+    Tipo: 1
+    DescripcionBreve: Juego Estilo Star Was Empire At War pero solo con la parte
+      espacial pero con barcos y en el agua.
     DesarrolloEnSolitario: 0
     PosiblesColaboraciones: []
+    NotasParaVictor: 
