@@ -4,16 +4,17 @@
 TagManager:
   serializedVersion: 3
   tags:
+  - Ball
   - Ground
   layers:
   - Default
   - TransparentFX
   - Ignore Raycast
-  - Player
+  - Environment
   - Water
   - UI
-  - Background
-  - 
+  - Player
+  - Door
   - 
   - 
   - 
@@ -50,9 +51,6 @@ TagManager:
     locked: 0
   - name: Dynamic
     uniqueID: 2144650943
-    locked: 0
-  - name: Interactive
-    uniqueID: 1138187009
     locked: 0
   m_RenderingLayers:
   - Default

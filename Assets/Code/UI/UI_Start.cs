@@ -2,18 +2,21 @@ using Code.Utils;
 using UnityEngine;
 using UnityEngine.UI;
 
+
 /// <summary>
-/// Mantiene referencias a todos los elementos de interfaz interactivos
-/// y permite navegar por el menú de la escena inicial 
+/// Mantiene referencias a todos los elementos de interfaz interactivos y permite navegar por el menú de la escena inicial
 /// </summary>
 public class UI_Start : Singleton<UI_Start>
 {
     #region ATTRIBUTES
 
+    #endregion
+
     [SerializeField]
     Button playButton;
 
-    #endregion
+
+
 
     #region METHODS
 

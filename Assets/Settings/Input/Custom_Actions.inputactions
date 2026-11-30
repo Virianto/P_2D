@@ -4,12 +4,12 @@
     "maps": [
         {
             "name": "Gameplay",
-            "id": "39473bd8-c114-4c65-aad4-d15003c13ff4",
+            "id": "247421bc-43cc-4ac8-a86b-cfb648a842fc",
             "actions": [
                 {
                     "name": "Jump",
                     "type": "Button",
-                    "id": "60a241a6-3548-4917-9d8b-e2536dec4c61",
+                    "id": "c47c3f95-add0-46e5-b04c-48e09f39774d",
                     "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
@@ -18,7 +18,7 @@
                 {
                     "name": "Dash",
                     "type": "Button",
-                    "id": "69b6cf20-1b21-4d96-8ded-7bee7532b069",
+                    "id": "c842c38a-64b4-4a13-8e6e-105f0c9fdf88",
                     "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
@@ -27,7 +27,7 @@
                 {
                     "name": "Move",
                     "type": "Value",
-                    "id": "f76c8297-c225-40fb-96cc-df2f4ccd0480",
+                    "id": "81113c78-f12e-45bd-a2c0-88466d80c572",
                     "expectedControlType": "Axis",
                     "processors": "",
                     "interactions": "",
@@ -36,7 +36,7 @@
                 {
                     "name": "Crouch",
                     "type": "Button",
-                    "id": "495926bc-c435-4c9c-b0f6-69008a956f59",
+                    "id": "767fb968-daa6-4e40-b23d-efaa65d3c541",
                     "expectedControlType": "",
                     "processors": "",
                     "interactions": "Press(behavior=2)",
@@ -45,50 +45,70 @@
                 {
                     "name": "Swing",
                     "type": "Button",
-                    "id": "e17168ac-1474-4d45-933d-0889cedc64d8",
+                    "id": "4a370c93-de3f-4b33-8f45-99672d6d7f94",
                     "expectedControlType": "",
                     "processors": "",
                     "interactions": "Press(behavior=2)",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "Attack",
+                    "type": "Button",
+                    "id": "3246100a-9a7d-4ce6-9bdd-b32a46f9b047",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
                     "initialStateCheck": false
                 }
             ],
             "bindings": [
                 {
                     "name": "",
-                    "id": "8ceeba8f-13cd-47cd-9d6c-1b3102f030c8",
+                    "id": "e91ab31f-c0b9-4994-89cc-e463f4331265",
                     "path": "<Keyboard>/space",
                     "interactions": "",
                     "processors": "",
-                    "groups": ";Teclado y Ratón",
+                    "groups": ";Keyboard and Mouse",
                     "action": "Jump",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },
                 {
                     "name": "",
-                    "id": "8f3d7092-edfa-4b8c-ba89-6c904fe4100a",
-                    "path": "",
+                    "id": "721e7f94-2359-405c-9ad8-ab9aff31c333",
+                    "path": "<Gamepad>/buttonSouth",
                     "interactions": "",
                     "processors": "",
-                    "groups": ";Consola",
+                    "groups": ";Console",
                     "action": "Jump",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },
                 {
                     "name": "",
-                    "id": "b9f88944-e95e-46c4-a6c8-7b5478798966",
-                    "path": "<Keyboard>/shift",
+                    "id": "54921071-faa6-47dc-873d-b61ca982cbfe",
+                    "path": "<Keyboard>/c",
                     "interactions": "",
                     "processors": "",
-                    "groups": ";Teclado y Ratón",
+                    "groups": ";Keyboard and Mouse",
+                    "action": "Dash",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "6f8ed98d-efe3-4295-9ad4-f22a40671967",
+                    "path": "<Gamepad>/buttonEast",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Console",
                     "action": "Dash",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },
                 {
                     "name": "1D Axis",
-                    "id": "9a710b78-7d38-4ac7-a6e9-aaa5755a8eaa",
+                    "id": "1620eb73-46ae-4320-a238-5f2fc7394bea",
                     "path": "1DAxis",
                     "interactions": "",
                     "processors": "",
@@ -99,29 +119,29 @@
                 },
                 {
                     "name": "negative",
-                    "id": "20ee7e18-81af-493d-a649-813e41757323",
+                    "id": "f629004b-8d1e-4d72-ab64-ee5d3cad5b0f",
                     "path": "<Keyboard>/leftArrow",
                     "interactions": "",
                     "processors": "",
-                    "groups": ";Teclado y Ratón",
+                    "groups": ";Keyboard and Mouse",
                     "action": "Move",
                     "isComposite": false,
                     "isPartOfComposite": true
                 },
                 {
                     "name": "positive",
-                    "id": "58c2ec96-c4e4-48ae-9658-febbb0a2a8df",
+                    "id": "1de5137b-debf-42ab-aff5-109634a141d1",
                     "path": "<Keyboard>/rightArrow",
                     "interactions": "",
                     "processors": "",
-                    "groups": ";Teclado y Ratón",
+                    "groups": ";Keyboard and Mouse",
                     "action": "Move",
                     "isComposite": false,
                     "isPartOfComposite": true
                 },
                 {
                     "name": "1D Axis",
-                    "id": "f7e70d88-28af-420b-92c9-f71b41e1b96e",
+                    "id": "f6b1a98d-2820-48b6-9587-2e5e52191a0d",
                     "path": "1DAxis",
                     "interactions": "",
                     "processors": "",
@@ -132,56 +152,177 @@
                 },
                 {
                     "name": "negative",
-                    "id": "b0e7a122-17e2-408d-8e55-ebd997cb9e18",
+                    "id": "3a21b667-25e7-4521-9d69-3afcba8fdab4",
                     "path": "<Keyboard>/a",
                     "interactions": "",
                     "processors": "",
-                    "groups": ";Teclado y Ratón",
+                    "groups": ";Keyboard and Mouse",
                     "action": "Move",
                     "isComposite": false,
                     "isPartOfComposite": true
                 },
                 {
                     "name": "positive",
-                    "id": "bfc74976-9238-45e1-bc6f-2485d5195612",
+                    "id": "016f43ac-4328-4921-8344-c8260d1cb46e",
                     "path": "<Keyboard>/d",
                     "interactions": "",
                     "processors": "",
-                    "groups": ";Teclado y Ratón",
+                    "groups": ";Keyboard and Mouse",
+                    "action": "Move",
+                    "isComposite": false,
+                    "isPartOfComposite": true
+                },
+                {
+                    "name": "1D Axis",
+                    "id": "b6be8b8f-6451-4704-839d-73d892b73547",
+                    "path": "1DAxis",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Move",
+                    "isComposite": true,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "negative",
+                    "id": "d273f7e8-3c85-4cb9-ab57-647428ad1949",
+                    "path": "<Gamepad>/leftStick/left",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Console",
+                    "action": "Move",
+                    "isComposite": false,
+                    "isPartOfComposite": true
+                },
+                {
+                    "name": "positive",
+                    "id": "205df9f5-1a04-41b9-8e43-34ac56ffc43c",
+                    "path": "<Gamepad>/leftStick/right",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Console",
+                    "action": "Move",
+                    "isComposite": false,
+                    "isPartOfComposite": true
+                },
+                {
+                    "name": "1D Axis",
+                    "id": "110b7d77-8967-4e6a-a39a-4b12c492bdc3",
+                    "path": "1DAxis",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Move",
+                    "isComposite": true,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "negative",
+                    "id": "abdc4e16-04f2-4982-b652-bba8c4e9d621",
+                    "path": "<Gamepad>/dpad/left",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Console",
+                    "action": "Move",
+                    "isComposite": false,
+                    "isPartOfComposite": true
+                },
+                {
+                    "name": "positive",
+                    "id": "d603692c-3295-4d58-962d-f8d59c3554da",
+                    "path": "<Gamepad>/dpad/right",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Console",
                     "action": "Move",
                     "isComposite": false,
                     "isPartOfComposite": true
                 },
                 {
                     "name": "",
-                    "id": "c4f84273-1b2e-4e0e-87eb-1bec47d7047f",
-                    "path": "<Keyboard>/s",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": ";Teclado y Ratón",
-                    "action": "Crouch",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
-                    "id": "3db221d4-c242-4944-a346-f3c711f46317",
+                    "id": "4fb7ea1d-ae7e-4a0f-8241-87307b02adf1",
                     "path": "<Keyboard>/downArrow",
                     "interactions": "",
                     "processors": "",
-                    "groups": ";Teclado y Ratón",
+                    "groups": ";Keyboard and Mouse",
                     "action": "Crouch",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },
                 {
                     "name": "",
-                    "id": "7eec3314-3d44-4180-9424-1c95af18a389",
+                    "id": "6895b9de-dc3c-435a-8df1-a19fbf05a0e0",
+                    "path": "<Keyboard>/s",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Keyboard and Mouse",
+                    "action": "Crouch",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "cf77af8b-742f-48f7-811e-f3e63c55fd39",
+                    "path": "<Gamepad>/leftStick/down",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Console",
+                    "action": "Crouch",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "c57473c6-889c-4a50-8089-ff4e0379f769",
+                    "path": "<Gamepad>/dpad/down",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Console",
+                    "action": "Crouch",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "84b9528f-2764-4984-b01e-23781b94ecdd",
                     "path": "<Keyboard>/x",
                     "interactions": "",
                     "processors": "",
-                    "groups": ";Teclado y Ratón",
+                    "groups": ";Keyboard and Mouse",
                     "action": "Swing",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "4eced36a-ac51-40f1-977e-d0fc06a4788a",
+                    "path": "<Gamepad>/buttonNorth",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Console",
+                    "action": "Swing",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "dc336c57-cd8c-4fdc-825a-67ac1f1274d8",
+                    "path": "<Keyboard>/z",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Keyboard and Mouse",
+                    "action": "Attack",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "36e082ac-f20f-4a03-a779-06e24ed16e8c",
+                    "path": "<Gamepad>/buttonWest",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Console",
+                    "action": "Attack",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }
@@ -190,8 +331,8 @@
     ],
     "controlSchemes": [
         {
-            "name": "Teclado y Ratón",
-            "bindingGroup": "Teclado y Ratón",
+            "name": "Keyboard and Mouse",
+            "bindingGroup": "Keyboard and Mouse",
             "devices": [
                 {
                     "devicePath": "<Keyboard>",
@@ -206,8 +347,8 @@
             ]
         },
         {
-            "name": "Consola",
-            "bindingGroup": "Consola",
+            "name": "Console",
+            "bindingGroup": "Console",
             "devices": [
                 {
                     "devicePath": "<DualShockGamepad>",

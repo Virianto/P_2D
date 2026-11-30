@@ -1,16 +1,23 @@
+using Code.Utils;
 using System.Collections;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
 /// <summary>
-/// * Crear una referencia al AnimatorController
-/// * Vincular variables de movimiento con parámetros del Animator Controller
+/// * Conectar esta clase con el componente PlayerInput
+/// * Crear métodos específicos para las acciones del ActionMap
+/// * Rellenar esos métodos con la funcionalidad correspondiente
+/// * Referenciar al Manager de puntos de balanceo
+/// * Referenciar al AnimatorController
+/// * Vincular variables de movimiento
 /// </summary>
 public class B_CapsulePlayer : MonoBehaviour
 {
     #region ATTRIBUTES
 
-    [Header("EXTERNAL REFERENCES")]
+    [Header("External references")]
+
+    M_DungeonManager dungeonManager;
 
     [SerializeField]
     Rigidbody2D rb_2D;
@@ -19,92 +26,85 @@ public class B_CapsulePlayer : MonoBehaviour
     Animator animController;
 
     [SerializeField]
-    M_SwingPoints swingPointsManager;
-
-    [Header("EDITABLE VALUES")]
+    M_SwingPoints swingsPointsManager;
 
     [SerializeField]
-    [Range(1, 30)]
-    float jumpForce = 2;
+    B_Attack2D attack;
+
+    [Header("Editable values")]
+
+    public int lifes = 3;
 
     [SerializeField]
-    [Range(1, 30)]
-    float dashForce = 3;
+    [Range(1, 10)]
+    float jumpForce = 5;
 
     [SerializeField]
-    [Range(1, 15)]
-    float moveSpeed = 3;
+    [Range(1, 10)]
+    float dashForce = 5;
+
+    [SerializeField]
+    [Range(1, 10)]
+    float moveSpeed = 5;
+
+    public AudioSource jump;
+
+    public AudioSource damage;
+
+    public AudioSource keyCollected;
+
+    public AudioSource heart;
+
+    public AudioSource sword;
+
+    public AudioSource dead;
+
+    public AudioSource swordSlashing;
 
     float movementValue;
+
     float originalXScale;
 
-    // Variable para controlar hacia dónde enfoco acciones y conectores
+    // Variable para controlar hacia dónde enfocamos acciones y conectores (1 == derecha, -1 == izquieda)
     float facingDirection = 1;
 
     bool isDashing = false;
+
     bool isGrounded = false;
+
     bool isDoubleJumping = false;
+
     bool isCrouching = false;
+
     bool isSwinging = false;
 
     #endregion
 
+
+
+
+
     #region METHODS
 
-    void Awake()
+    private void Awake()
     {
         originalXScale = transform.localScale.x;
-        Debug.Log("¡La respuesta está aquí!");
     }
 
-    void OnMove(InputValue value)
+    void OnJump()
     {
-        // Introducir información de Input en la variable movementValue
-        movementValue = value.Get<float>();               
-
-        if (movementValue != 0) 
-        {
-            facingDirection = movementValue > 0 ? 1 : -1;
-
-            transform.localScale = new Vector3(
-                originalXScale * facingDirection,
-                transform.localScale.y,
-                transform.localScale.z);
-        }    
-        Debug.Log("Esto es demasiado 6_7");
-    }
-
-    /// <summary>
-    /// Ojo PEDAZO DE PISTA
-    /// </summary>
-    void Update()
-    {
-        Debug.Log("Esto es demasiado 6_8");
-    }
-    
-    void FixedUpdate()
-    {
-        if (!isDashing && !isSwinging && !isCrouching)
-        {
-            rb_2D.linearVelocityX = movementValue * moveSpeed;
-            animController.SetFloat("HorizontalSpeed", Mathf.Abs(rb_2D.linearVelocityX));            
-        }
-
-        // Control de velocidad vertical para modificar animaciones:
-        animController.SetFloat("VerticalSpeed", rb_2D.linearVelocityY);
-    }
-
-    void OnJump(InputValue value)
-    {
-        // Acceder al componente RigidBody2D a través de la variable y modificar su velocidad vertical
+        // Acceder al componente Rigidbody2D a través de la variable y modificar su velocidad vertical
         if (isGrounded && !isCrouching)
         {
             rb_2D.linearVelocityY = jumpForce;
+            jump.Play();
         }
         else if (!isDoubleJumping && !isCrouching)
         {
             rb_2D.linearVelocityY = jumpForce;
-            isDoubleJumping = true; 
+            jump.Play();
+
+            isDoubleJumping = true;
         }
     }
 
@@ -113,73 +113,119 @@ public class B_CapsulePlayer : MonoBehaviour
         if (!isDashing && !isCrouching)
         {
             StartCoroutine(DashRoutine());
-        }         
+        }
     }
 
     IEnumerator DashRoutine()
     {
+        // Lanzar la animación
+        animController.SetTrigger("IsDashing");
+
+        // Lanzar el sonido
+        swordSlashing.Play();
+
         // Empujar al jugador con la fuerza indicada
         rb_2D.linearVelocityX = dashForce * facingDirection;
-        // Modificar el booleano de estado
+
+        // Modificar el boolenao de estado
         isDashing = true;
-        // Esperar un tiempo X
-        yield return new WaitForSeconds(0.5f);
+
+        // Esperar un tiempo
+        yield return new WaitForSeconds(1);
+
         // Modificar el booleano de estado
         isDashing = false;
+    }
+
+    void OnAttack(InputValue value)
+    {
+        if (!isDashing && !isCrouching)
+        {
+            animController.SetTrigger("IsAttacking");
+
+            sword.Play();
+
+            attack.Attack();
+        }
+    }
+
+    void OnMove(InputValue value)
+    {
+        // Introducir información de Input en la variable movementValue
+        movementValue = value.Get<float>();
+
+        if (movementValue != 0)
+        {
+            facingDirection = movementValue > 0 ? 1 : -1;
+
+            transform.localScale = new Vector3(facingDirection, transform.localScale.y, transform.localScale.z);
+        }
     }
 
     void OnCrouch(InputValue value)
     {
         isCrouching = value.isPressed;
 
+        Vector3 newLocalScale = new Vector3(transform.localScale.x, isCrouching ? (transform.localScale.y / 1.5f) : (transform.localScale.y * 1.5f), transform.localScale.z);
+        transform.localScale = newLocalScale; 
+
         animController.SetBool("IsCrouching", isCrouching);
-    }
-
-    void OnTriggerEnter2D(Collider2D collision)
-    {     
-        if (collision.CompareTag("Ground"))
-        {
-            isGrounded = true;
-            isDoubleJumping = false;
-            animController.SetBool("IsGrounded", isGrounded);
-        }        
-    }
-
-    void OnTriggerExit2D(Collider2D collision)
-    {
-        if (collision.CompareTag("Ground"))
-        {
-            isGrounded = false;
-            animController.SetBool("IsGrounded", isGrounded);
-        }        
     }
 
     void OnSwing(InputValue value)
     {
-        isSwinging = value.isPressed;
-
-        if (isSwinging)
-        {            
-            swingPointsManager.ConnectPlayerToJoint();
+        if (value.isPressed)
+        {
+            isSwinging = true;
+            swingsPointsManager.ConnectPlayerToJoint();
         }
         else
         {
-            swingPointsManager.DisconnectPlayerFromJoint();
-        }        
+            isSwinging = false;
+            swingsPointsManager.DisconnectPlayerFromJoint();
+        }
     }
 
-    void BooleanQuestion(bool A, bool B)
+    private void FixedUpdate()
     {
-        int result = 0;
+        if (!isDashing && !isSwinging)
+        // !isDashing && !isSwinging -> True cuando los dos booleanos son False
+        // !isDashing || !isSwinging -> True cuando uno o los dos booleanos son False
 
-        if (A || B)
         {
-            result = 1;
+            rb_2D.linearVelocityX = movementValue * moveSpeed;
+
+            animController.SetFloat("HorizontalSpeed", Mathf.Abs(rb_2D.linearVelocityX));
         }
-        else
+
+        animController.SetFloat("VerticalSpeed", rb_2D.linearVelocityY);
+    }
+
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+        if (collision.CompareTag("Ground"))
         {
-            result = -1;
+            // Modificar un booleano que permita saltar
+            isGrounded = true;
+
+            // Modificar un booleano que no permita saltar más
+            isDoubleJumping = false;
+
+            // Comunicar al AnimatorController que estamos en el suelo
+            animController.SetBool("IsGrounded", isGrounded);
         }
+    }
+
+    private void OnTriggerExit2D(Collider2D collision)
+    {
+        if (collision.CompareTag("Ground"))
+        {
+            // Modificar un booleano que no permita saltar
+            isGrounded = false;
+
+            // Comunicar al AnimatorController que estamos en el suelo
+            animController.SetBool("IsGrounded", isGrounded);
+        }    
     }
 
     #endregion
