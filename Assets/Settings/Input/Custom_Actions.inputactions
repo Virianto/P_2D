@@ -4,12 +4,12 @@
     "maps": [
         {
             "name": "Gameplay",
-            "id": "d769b650-1b5c-4000-90ef-68d0d507505c",
+            "id": "39473bd8-c114-4c65-aad4-d15003c13ff4",
             "actions": [
                 {
                     "name": "Jump",
                     "type": "Button",
-                    "id": "15ec544e-23c2-4b0e-a646-f2cee316dfc9",
+                    "id": "60a241a6-3548-4917-9d8b-e2536dec4c61",
                     "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
@@ -18,7 +18,7 @@
                 {
                     "name": "Dash",
                     "type": "Button",
-                    "id": "deaefde2-a6fb-4a58-92ee-98203ec2c27d",
+                    "id": "69b6cf20-1b21-4d96-8ded-7bee7532b069",
                     "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
@@ -27,25 +27,16 @@
                 {
                     "name": "Move",
                     "type": "Value",
-                    "id": "786ababf-61cb-4a20-af1f-0dc82a5ea852",
+                    "id": "f76c8297-c225-40fb-96cc-df2f4ccd0480",
                     "expectedControlType": "Axis",
                     "processors": "",
                     "interactions": "",
                     "initialStateCheck": true
                 },
                 {
-                    "name": "Enganche",
-                    "type": "Button",
-                    "id": "f31db81e-21eb-4f2b-9834-65eb632a598e",
-                    "expectedControlType": "",
-                    "processors": "",
-                    "interactions": "",
-                    "initialStateCheck": false
-                },
-                {
                     "name": "Crouch",
                     "type": "Button",
-                    "id": "a1cd6135-5f3c-4c9a-af47-5369b5f655c1",
+                    "id": "495926bc-c435-4c9c-b0f6-69008a956f59",
                     "expectedControlType": "",
                     "processors": "",
                     "interactions": "Press(behavior=2)",
@@ -54,7 +45,7 @@
                 {
                     "name": "Swing",
                     "type": "Button",
-                    "id": "c3bb2086-598f-40e4-bb3c-1d9fec636401",
+                    "id": "e17168ac-1474-4d45-933d-0889cedc64d8",
                     "expectedControlType": "",
                     "processors": "",
                     "interactions": "Press(behavior=2)",
@@ -64,29 +55,40 @@
             "bindings": [
                 {
                     "name": "",
-                    "id": "aa37ceab-0e15-4d00-a261-6cfbdcee1406",
+                    "id": "8ceeba8f-13cd-47cd-9d6c-1b3102f030c8",
                     "path": "<Keyboard>/space",
                     "interactions": "",
                     "processors": "",
-                    "groups": ";Teclado Y Raton",
+                    "groups": ";Teclado y Ratón",
                     "action": "Jump",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },
                 {
                     "name": "",
-                    "id": "c33d5a2b-2265-4ea4-a9d8-64aa7d7a4f18",
-                    "path": "<Keyboard>/leftShift",
+                    "id": "8f3d7092-edfa-4b8c-ba89-6c904fe4100a",
+                    "path": "",
                     "interactions": "",
                     "processors": "",
-                    "groups": ";Teclado Y Raton",
+                    "groups": ";Consola",
+                    "action": "Jump",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "b9f88944-e95e-46c4-a6c8-7b5478798966",
+                    "path": "<Keyboard>/shift",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Teclado y Ratón",
                     "action": "Dash",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },
                 {
                     "name": "1D Axis",
-                    "id": "ec9a40b6-3932-4ec4-af5d-8a91917f0695",
+                    "id": "9a710b78-7d38-4ac7-a6e9-aaa5755a8eaa",
                     "path": "1DAxis",
                     "interactions": "",
                     "processors": "",
@@ -97,55 +99,88 @@
                 },
                 {
                     "name": "negative",
-                    "id": "03395479-1cd6-4bd0-909b-1aa8ce78913a",
-                    "path": "<Keyboard>/a",
+                    "id": "20ee7e18-81af-493d-a649-813e41757323",
+                    "path": "<Keyboard>/leftArrow",
                     "interactions": "",
                     "processors": "",
-                    "groups": ";Teclado Y Raton",
+                    "groups": ";Teclado y Ratón",
                     "action": "Move",
                     "isComposite": false,
                     "isPartOfComposite": true
                 },
                 {
                     "name": "positive",
-                    "id": "ad9fe7f5-c831-438f-a9c3-60effce6a3bd",
+                    "id": "58c2ec96-c4e4-48ae-9658-febbb0a2a8df",
+                    "path": "<Keyboard>/rightArrow",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Teclado y Ratón",
+                    "action": "Move",
+                    "isComposite": false,
+                    "isPartOfComposite": true
+                },
+                {
+                    "name": "1D Axis",
+                    "id": "f7e70d88-28af-420b-92c9-f71b41e1b96e",
+                    "path": "1DAxis",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Move",
+                    "isComposite": true,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "negative",
+                    "id": "b0e7a122-17e2-408d-8e55-ebd997cb9e18",
+                    "path": "<Keyboard>/a",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Teclado y Ratón",
+                    "action": "Move",
+                    "isComposite": false,
+                    "isPartOfComposite": true
+                },
+                {
+                    "name": "positive",
+                    "id": "bfc74976-9238-45e1-bc6f-2485d5195612",
                     "path": "<Keyboard>/d",
                     "interactions": "",
                     "processors": "",
-                    "groups": ";Teclado Y Raton",
+                    "groups": ";Teclado y Ratón",
                     "action": "Move",
                     "isComposite": false,
                     "isPartOfComposite": true
                 },
                 {
                     "name": "",
-                    "id": "7e9e700b-79b7-4720-b520-a50d8bd65d3e",
-                    "path": "<Keyboard>/j",
+                    "id": "c4f84273-1b2e-4e0e-87eb-1bec47d7047f",
+                    "path": "<Keyboard>/s",
                     "interactions": "",
                     "processors": "",
-                    "groups": ";Teclado Y Raton",
-                    "action": "Enganche",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
-                    "id": "722272af-1585-4942-baf3-a58786081800",
-                    "path": "<Keyboard>/leftCtrl",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": ";Teclado Y Raton",
+                    "groups": ";Teclado y Ratón",
                     "action": "Crouch",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },
                 {
                     "name": "",
-                    "id": "07380b1b-edf6-4a8b-8696-4ea6e84b484f",
+                    "id": "3db221d4-c242-4944-a346-f3c711f46317",
+                    "path": "<Keyboard>/downArrow",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Teclado y Ratón",
+                    "action": "Crouch",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "7eec3314-3d44-4180-9424-1c95af18a389",
                     "path": "<Keyboard>/x",
                     "interactions": "",
                     "processors": "",
-                    "groups": ";Teclado Y Raton",
+                    "groups": ";Teclado y Ratón",
                     "action": "Swing",
                     "isComposite": false,
                     "isPartOfComposite": false
@@ -155,8 +190,8 @@
     ],
     "controlSchemes": [
         {
-            "name": "Teclado Y Raton",
-            "bindingGroup": "Teclado Y Raton",
+            "name": "Teclado y Ratón",
+            "bindingGroup": "Teclado y Ratón",
             "devices": [
                 {
                     "devicePath": "<Keyboard>",

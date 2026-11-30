@@ -1,22 +1,24 @@
 using Code.Utils;
-using UnityEngine;
 using UnityEngine.SceneManagement;
 
 /// <summary>
-/// Aqui va el enunciado del proposito de esta clase
+/// Aplica los cambios de configuración seleccionados en el menú
+/// y permite navegar hacia la escena de juego
 /// </summary>
-
 public class M_Start : Singleton<M_Start>
 {
-   #region ATTRIBUTES
-   #endregion
-   #region METHODS
+    #region ATTRIBUTES
 
-    public void SwicthToGameScene()
+
+    #endregion
+
+    #region METHODS
+
+    public void SwitchToGameScene()
     {
+        // Accedo a SceneManager y solicito que cargue la escena de juego por índice
         SceneManager.LoadScene(1);
     }
 
-   #endregion    
+    #endregion
 }
-

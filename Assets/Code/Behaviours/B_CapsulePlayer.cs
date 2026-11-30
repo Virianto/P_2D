@@ -54,14 +54,15 @@ public class B_CapsulePlayer : MonoBehaviour
     void Awake()
     {
         originalXScale = transform.localScale.x;
+        Debug.Log("¡La respuesta está aquí!");
     }
 
     void OnMove(InputValue value)
     {
         // Introducir información de Input en la variable movementValue
-        movementValue = value.Get<float>();
+        movementValue = value.Get<float>();               
 
-        if (movementValue != 0)
+        if (movementValue != 0) 
         {
             facingDirection = movementValue > 0 ? 1 : -1;
 
@@ -69,15 +70,24 @@ public class B_CapsulePlayer : MonoBehaviour
                 originalXScale * facingDirection,
                 transform.localScale.y,
                 transform.localScale.z);
-        }
+        }    
+        Debug.Log("Esto es demasiado 6_7");
     }
 
+    /// <summary>
+    /// Ojo PEDAZO DE PISTA
+    /// </summary>
+    void Update()
+    {
+        Debug.Log("Esto es demasiado 6_8");
+    }
+    
     void FixedUpdate()
     {
         if (!isDashing && !isSwinging && !isCrouching)
         {
             rb_2D.linearVelocityX = movementValue * moveSpeed;
-            animController.SetFloat("HorizontalSpeed", Mathf.Abs(rb_2D.linearVelocityX));
+            animController.SetFloat("HorizontalSpeed", Mathf.Abs(rb_2D.linearVelocityX));            
         }
 
         // Control de velocidad vertical para modificar animaciones:
@@ -94,7 +104,7 @@ public class B_CapsulePlayer : MonoBehaviour
         else if (!isDoubleJumping && !isCrouching)
         {
             rb_2D.linearVelocityY = jumpForce;
-            isDoubleJumping = true;
+            isDoubleJumping = true; 
         }
     }
 
@@ -103,7 +113,7 @@ public class B_CapsulePlayer : MonoBehaviour
         if (!isDashing && !isCrouching)
         {
             StartCoroutine(DashRoutine());
-        }
+        }         
     }
 
     IEnumerator DashRoutine()
@@ -126,13 +136,13 @@ public class B_CapsulePlayer : MonoBehaviour
     }
 
     void OnTriggerEnter2D(Collider2D collision)
-    {
+    {     
         if (collision.CompareTag("Ground"))
         {
             isGrounded = true;
             isDoubleJumping = false;
             animController.SetBool("IsGrounded", isGrounded);
-        }
+        }        
     }
 
     void OnTriggerExit2D(Collider2D collision)
@@ -141,7 +151,7 @@ public class B_CapsulePlayer : MonoBehaviour
         {
             isGrounded = false;
             animController.SetBool("IsGrounded", isGrounded);
-        }
+        }        
     }
 
     void OnSwing(InputValue value)
@@ -149,12 +159,26 @@ public class B_CapsulePlayer : MonoBehaviour
         isSwinging = value.isPressed;
 
         if (isSwinging)
-        {
+        {            
             swingPointsManager.ConnectPlayerToJoint();
         }
         else
         {
             swingPointsManager.DisconnectPlayerFromJoint();
+        }        
+    }
+
+    void BooleanQuestion(bool A, bool B)
+    {
+        int result = 0;
+
+        if (A || B)
+        {
+            result = 1;
+        }
+        else
+        {
+            result = -1;
         }
     }
 
