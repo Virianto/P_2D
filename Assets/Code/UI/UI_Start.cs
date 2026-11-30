@@ -1,10 +1,11 @@
-using Code.Utils;
 using UnityEngine;
+using UnityEngine.Rendering;
 using UnityEngine.UI;
+using Code.Utils;
 
 /// <summary>
 /// Mantiene referencias a todos los elementos de interfaz interactivos
-/// y permite navegar por el menú de la escena inicial 
+/// y permite navefar por el menú de la escena inicial
 /// </summary>
 public class UI_Start : Singleton<UI_Start>
 {
@@ -19,7 +20,6 @@ public class UI_Start : Singleton<UI_Start>
 
     public void StartGame()
     {
-        // Acceder al Manager de la escena para que cambie a escena de juego
         M_Start.Instance.SwitchToGameScene();
     }
 

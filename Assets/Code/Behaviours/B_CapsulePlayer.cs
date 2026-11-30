@@ -3,8 +3,12 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 
 /// <summary>
-/// * Crear una referencia al AnimatorController
-/// * Vincular variables de movimiento con parámetros del Animator Controller
+/// X IMPLEMENTAR DIRECCIÓN 
+/// X ARREGLAR EL DASH
+/// * IMPLEMENTAR DETECCIÓN DE SUELO
+/// * IMPLEMENTAR DOBLE SALTO
+/// * IMPLEMENTAR BALANCEO
+/// Referencia a AnimatorController
 /// </summary>
 public class B_CapsulePlayer : MonoBehaviour
 {
@@ -14,106 +18,127 @@ public class B_CapsulePlayer : MonoBehaviour
 
     [SerializeField]
     Rigidbody2D rb_2D;
-
-    [SerializeField]
-    Animator animController;
-
     [SerializeField]
     M_SwingPoints swingPointsManager;
+    [SerializeField]
+    Animator animator;
 
     [Header("EDITABLE VALUES")]
 
     [SerializeField]
-    [Range(1, 30)]
+    [Range(1, 15)]
     float jumpForce = 2;
 
     [SerializeField]
-    [Range(1, 30)]
+    [Range(1, 15)]
     float dashForce = 3;
 
     [SerializeField]
-    [Range(1, 15)]
+    [Range(1, 20)]
     float moveSpeed = 3;
 
     float movementValue;
-    float originalXScale;
 
     // Variable para controlar hacia dónde enfoco acciones y conectores
     float facingDirection = 1;
+    float originalXScale;
 
     bool isDashing = false;
     bool isGrounded = false;
     bool isDoubleJumping = false;
     bool isCrouching = false;
     bool isSwinging = false;
+    Vector3 playerScale;
 
     #endregion
 
     #region METHODS
 
-    void Awake()
+    private void Awake()
     {
+        playerScale = transform.localScale;
         originalXScale = transform.localScale.x;
-        Debug.Log("¡La respuesta está aquí!");
     }
 
     void OnMove(InputValue value)
     {
+        animator.SetBool("IsCrouching", false);
         // Introducir información de Input en la variable movementValue
-        movementValue = value.Get<float>();               
 
-        if (movementValue != 0) 
+        movementValue = value.Get<float>();
+
+        if (movementValue != 0)
         {
-            facingDirection = movementValue > 0 ? 1 : -1;
-
-            transform.localScale = new Vector3(
-                originalXScale * facingDirection,
-                transform.localScale.y,
-                transform.localScale.z);
-        }    
-        Debug.Log("Esto es demasiado 6_7");
+            facingDirection = movementValue >= 0 ? 1 : -1;
+            playerScale = new Vector3(originalXScale * facingDirection, playerScale.y, playerScale.z);
+            transform.localScale = playerScale;
+        }
     }
 
-    /// <summary>
-    /// Ojo PEDAZO DE PISTA
-    /// </summary>
-    void Update()
-    {
-        Debug.Log("Esto es demasiado 6_8");
-    }
-    
     void FixedUpdate()
     {
-        if (!isDashing && !isSwinging && !isCrouching)
+        if (!isDashing && !isSwinging && !isCrouching) 
         {
             rb_2D.linearVelocityX = movementValue * moveSpeed;
-            animController.SetFloat("HorizontalSpeed", Mathf.Abs(rb_2D.linearVelocityX));            
+            animator.SetFloat("HorizontalSpeed", Mathf.Abs(rb_2D.linearVelocityX));
         }
 
-        // Control de velocidad vertical para modificar animaciones:
-        animController.SetFloat("VerticalSpeed", rb_2D.linearVelocityY);
+        //Control de velocidad vertical para controlar animaciones
+        animator.SetFloat("VerticalSpeed", rb_2D.linearVelocityY);
     }
 
-    void OnJump(InputValue value)
+    void OnJump()
     {
-        // Acceder al componente RigidBody2D a través de la variable y modificar su velocidad vertical
-        if (isGrounded && !isCrouching)
+        if (isGrounded)
         {
+            // Acceder al componente RigidBody2D a través de la variable y modificar su velocidad vertical
             rb_2D.linearVelocityY = jumpForce;
+            animator.SetBool("IsCrouching", false);
         }
-        else if (!isDoubleJumping && !isCrouching)
+        else if (!isDoubleJumping)
         {
             rb_2D.linearVelocityY = jumpForce;
-            isDoubleJumping = true; 
+            isDoubleJumping = true;
+            animator.Play("Jump", 0, 0);
         }
     }
 
     void OnDash()
     {
-        if (!isDashing && !isCrouching)
+        if (!isDashing)
         {
+            animator.Play("Dash", 0, 0);
             StartCoroutine(DashRoutine());
-        }         
+            //animator.Play("MartialHero", 0, 0);
+        }
+    }
+
+    void OnCrouch(InputValue input)
+    {
+        if (isCrouching = input.isPressed)
+            animator.SetBool("IsCrouching", true);
+        else
+            animator.SetBool("IsCrouching", false);
+
+        //Vector3 newPlayerScale = playerScale;
+
+        //newPlayerScale.y = isCrouching ? playerScale.y / 1.5f : playerScale.y;
+        //transform.localScale = newPlayerScale;
+    }
+
+    void OnSwing(InputValue input)
+    {
+        if (input.isPressed)
+        {
+            Debug.Log("Conectado");
+            isSwinging = true;
+            swingPointsManager.ConnectPlayerToJoint();
+        }
+        else
+        {
+            isSwinging = false;
+            swingPointsManager.DisconnectPlayerJoint();
+        }
     }
 
     IEnumerator DashRoutine()
@@ -128,57 +153,23 @@ public class B_CapsulePlayer : MonoBehaviour
         isDashing = false;
     }
 
-    void OnCrouch(InputValue value)
+    private void OnTriggerEnter2D(Collider2D collision)
     {
-        isCrouching = value.isPressed;
-
-        animController.SetBool("IsCrouching", isCrouching);
-    }
-
-    void OnTriggerEnter2D(Collider2D collision)
-    {     
         if (collision.CompareTag("Ground"))
         {
+            Debug.Log("Detectado suelo");
             isGrounded = true;
+            animator.SetBool("IsGrounded", isGrounded);
             isDoubleJumping = false;
-            animController.SetBool("IsGrounded", isGrounded);
-        }        
+        }
     }
 
-    void OnTriggerExit2D(Collider2D collision)
+    private void OnTriggerExit2D(Collider2D collision)
     {
         if (collision.CompareTag("Ground"))
         {
             isGrounded = false;
-            animController.SetBool("IsGrounded", isGrounded);
-        }        
-    }
-
-    void OnSwing(InputValue value)
-    {
-        isSwinging = value.isPressed;
-
-        if (isSwinging)
-        {            
-            swingPointsManager.ConnectPlayerToJoint();
-        }
-        else
-        {
-            swingPointsManager.DisconnectPlayerFromJoint();
-        }        
-    }
-
-    void BooleanQuestion(bool A, bool B)
-    {
-        int result = 0;
-
-        if (A || B)
-        {
-            result = 1;
-        }
-        else
-        {
-            result = -1;
+            animator.SetBool("IsGrounded", isGrounded);
         }
     }
 

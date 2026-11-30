@@ -4,15 +4,18 @@
 TagManager:
   serializedVersion: 3
   tags:
+  - Flipper1
+  - Flipper2
+  - Undefined
   - Ground
   layers:
   - Default
   - TransparentFX
   - Ignore Raycast
-  - Player
+  - 
   - Water
   - UI
-  - Background
+  - 
   - 
   - 
   - 
@@ -43,16 +46,13 @@ TagManager:
     uniqueID: 0
     locked: 0
   - name: Background
-    uniqueID: 2676114733
+    uniqueID: 189828749
     locked: 0
-  - name: Environment
-    uniqueID: 942587465
+  - name: Enviroment
+    uniqueID: 1460023123
     locked: 0
   - name: Dynamic
-    uniqueID: 2144650943
-    locked: 0
-  - name: Interactive
-    uniqueID: 1138187009
+    uniqueID: 466723507
     locked: 0
   m_RenderingLayers:
   - Default

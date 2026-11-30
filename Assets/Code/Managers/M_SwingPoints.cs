@@ -2,7 +2,11 @@ using System.Collections.Generic;
 using UnityEngine;
 
 /// <summary>
-/// 
+/// Distancia mínima para activar springJoints
+/// Lista con todos los joints de la escena (spring)
+/// Calculo constante de cual es el spring más cercano
+/// Referencia jugador
+/// Capacidad de con/desconectar jugador
 /// </summary>
 public class M_SwingPoints : MonoBehaviour
 {
@@ -11,65 +15,62 @@ public class M_SwingPoints : MonoBehaviour
     [Header("EXTERNAL REFERENCES")]
 
     [SerializeField]
-    B_CapsulePlayer player;
-
+    List<SpringJoint2D> allJointsList = new();
     [SerializeField]
-    List<DistanceJoint2D> allJointsList = new();
+    B_CapsulePlayer player;
 
     [Header("EDITABLE VALUES")]
 
-    [SerializeField]
     [Range(0, 20)]
     float minDistanceToSwing = 6;
 
-    DistanceJoint2D currentClosestJoint;
+    SpringJoint2D currentClosesJoint;
+
+    Vector3 playerPos;
 
     #endregion
 
     #region METHODS
 
-    void Update()
+    private void Update()
     {
-        // chivato para quedarme con el joint más cercano
+        playerPos = player.transform.position;
+
         float closestCurrentDistance = Mathf.Infinity;
 
-        // Recorrer la lista de TODOS los joints y buscar el más próximo al jugador
-        for(int i = 0;  i < allJointsList.Count; ++i)
+        for (int i = 0; i < allJointsList.Count; i++)
         {
-            float distanceBetweenPlayerAndJoint = 
-                Vector3.Distance(
-                    player.transform.position, 
-                    allJointsList[i].transform.position);
+            float distanceBetwPlayerJoint = Vector3.Distance(playerPos, allJointsList[i].transform.position);
 
-            // Si el joint está a una distancia válida para balancearme...
-            if(distanceBetweenPlayerAndJoint <= minDistanceToSwing)
+            //Si la distancia de este joint es meno que 
+            if (distanceBetwPlayerJoint <= minDistanceToSwing)
             {
-                // Si la distancia de este joint es la menor que llevo calculada hasta ahora...
-                if (distanceBetweenPlayerAndJoint < closestCurrentDistance)
+                //Si la distancia de este joint es la menor que llevo calculada...
+                if (distanceBetwPlayerJoint < closestCurrentDistance)
                 {
-                    // Me quedo con este valor para las futuras comparaciones
-                    closestCurrentDistance = distanceBetweenPlayerAndJoint;
-                    // Me quedo con el elemento de la lista para conectar al jugador
-                    currentClosestJoint = allJointsList[i];
+                    //Me quedo con este valor para futuras comparaciones
+                    closestCurrentDistance = distanceBetwPlayerJoint;
+                    //Me quedo con el elemento a conectar al player
+                    currentClosesJoint = allJointsList[i];
                 }
-            }                       
+            }
         }
     }
 
     public void ConnectPlayerToJoint()
     {
-        // Si no hay conexión válida posible, no hago nada
-        if (currentClosestJoint != null)
+        //Si no hay conexión válida, no hacemos nada
+        if (currentClosesJoint != null)
         {
-            currentClosestJoint.connectedBody = player.GetComponent<Rigidbody2D>();
+            currentClosesJoint.connectedBody = player.GetComponent<Rigidbody2D>();
         }
     }
 
-    public void DisconnectPlayerFromJoint()
+    public void DisconnectPlayerJoint()
     {
-        if (currentClosestJoint != null)
+        if(currentClosesJoint != null)
         {
-            currentClosestJoint.connectedBody = null;
+            currentClosesJoint.connectedBody = null;
         }
     }
 

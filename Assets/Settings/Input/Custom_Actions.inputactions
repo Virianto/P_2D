@@ -36,7 +36,7 @@
                 {
                     "name": "Crouch",
                     "type": "Button",
-                    "id": "495926bc-c435-4c9c-b0f6-69008a956f59",
+                    "id": "40b02e95-f4d5-46b1-9ae1-0f9d322b9476",
                     "expectedControlType": "",
                     "processors": "",
                     "interactions": "Press(behavior=2)",
@@ -45,10 +45,10 @@
                 {
                     "name": "Swing",
                     "type": "Button",
-                    "id": "e17168ac-1474-4d45-933d-0889cedc64d8",
+                    "id": "6a0adb51-1ab4-4b22-8220-48b96558fc06",
                     "expectedControlType": "",
                     "processors": "",
-                    "interactions": "Press(behavior=2)",
+                    "interactions": "",
                     "initialStateCheck": false
                 }
             ],
@@ -56,7 +56,7 @@
                 {
                     "name": "",
                     "id": "8ceeba8f-13cd-47cd-9d6c-1b3102f030c8",
-                    "path": "<Keyboard>/space",
+                    "path": "<Keyboard>/w",
                     "interactions": "",
                     "processors": "",
                     "groups": ";Teclado y Ratón",
@@ -66,11 +66,11 @@
                 },
                 {
                     "name": "",
-                    "id": "8f3d7092-edfa-4b8c-ba89-6c904fe4100a",
-                    "path": "",
+                    "id": "7259ce9d-3628-4bfd-90fa-5db4d7af4171",
+                    "path": "<Keyboard>/upArrow",
                     "interactions": "",
                     "processors": "",
-                    "groups": ";Consola",
+                    "groups": ";Teclado y Ratón",
                     "action": "Jump",
                     "isComposite": false,
                     "isPartOfComposite": false
@@ -154,9 +154,9 @@
                 },
                 {
                     "name": "",
-                    "id": "c4f84273-1b2e-4e0e-87eb-1bec47d7047f",
+                    "id": "f129fd01-8375-461e-8d07-75eed497ebba",
                     "path": "<Keyboard>/s",
-                    "interactions": "",
+                    "interactions": "Press(behavior=2)",
                     "processors": "",
                     "groups": ";Teclado y Ratón",
                     "action": "Crouch",
@@ -165,9 +165,9 @@
                 },
                 {
                     "name": "",
-                    "id": "3db221d4-c242-4944-a346-f3c711f46317",
+                    "id": "1e52d462-a02e-4059-8d97-fb59157b55a8",
                     "path": "<Keyboard>/downArrow",
-                    "interactions": "",
+                    "interactions": "Press(behavior=2)",
                     "processors": "",
                     "groups": ";Teclado y Ratón",
                     "action": "Crouch",
@@ -176,9 +176,9 @@
                 },
                 {
                     "name": "",
-                    "id": "7eec3314-3d44-4180-9424-1c95af18a389",
-                    "path": "<Keyboard>/x",
-                    "interactions": "",
+                    "id": "ba230248-016f-4901-93fa-89948c9c34a7",
+                    "path": "<Mouse>/rightButton",
+                    "interactions": "Press(behavior=2)",
                     "processors": "",
                     "groups": ";Teclado y Ratón",
                     "action": "Swing",
