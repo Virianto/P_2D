@@ -17,8 +17,9 @@ MonoBehaviour:
       que se corresponde con tu nombre\n3 - Rellena el formulario. Guarda proyecto
       y haz un commit\n4 - Haz PUSH de la rama a origen para que V\xEDctor pueda
       recibirlo"
-    Proyecto: 
+    Proyecto: Project .5 (No definitivo)
     Tipo: 0
-    DescripcionBreve: 
+    DescripcionBreve: 2.5D roguelike Twin Stick shooter/hacknslash
     DesarrolloEnSolitario: 0
     PosiblesColaboraciones: []
+    NotasParaVictor: "No es definitivo, me gustar\xEDa probar VR"
