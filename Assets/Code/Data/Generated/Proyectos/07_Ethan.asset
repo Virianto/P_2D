@@ -17,8 +17,9 @@ MonoBehaviour:
       que se corresponde con tu nombre\n3 - Rellena el formulario. Guarda proyecto
       y haz un commit\n4 - Haz PUSH de la rama a origen para que V\xEDctor pueda
       recibirlo"
-    Proyecto: 
-    Tipo: 0
-    DescripcionBreve: 
-    DesarrolloEnSolitario: 0
+    Proyecto: "hack \xB4n slash "
+    Tipo: 1
+    DescripcionBreve: 'Tipo Devil May Cry o God Of War, con camara fixed '
+    DesarrolloEnSolitario: 1
     PosiblesColaboraciones: []
+    NotasParaVictor: Alomejor me tienes que ayudar con las colisiones de ataques
