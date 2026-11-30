@@ -39,6 +39,10 @@ public struct D_SingleProject
     
     [Space(13)]
     
-    [Tooltip("Agrega a aquellas personas con las que quieras desarrollar tu propio proyecto o a las que crees que podrías ayudar con el suyo")]
+    [Tooltip("Agrega a aquellas personas con las que quieras desarrollar tu propio proyecto o las 'CAPACIDADES' que necesitas")]
     public List<string> PosiblesColaboraciones;
+
+    [Tooltip("Escribe aquí cualquier detalle que me falte o que necesites comentar al profesor")]
+    [TextArea(3, 7)]
+    public string NotasParaVictor;
 }

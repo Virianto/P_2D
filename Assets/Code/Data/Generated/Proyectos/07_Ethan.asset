@@ -9,16 +9,16 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2386ffd04bcbaf847bc1a1ec9e08a13e, type: 3}
-  m_Name: Alberto
-  m_EditorClassIdentifier: Assembly-CSharp::SO_FormularioPerfil
-  perfil:
+  m_Script: {fileID: 11500000, guid: d179cbc35ef76b244887e12cf24ed36c, type: 3}
+  m_Name: 07_Ethan
+  m_EditorClassIdentifier: Assembly-CSharp::SO_FormularioProyecto
+  proyecto:
     LEEME_PorFavor: "1 - Lee todos los campos de este formulario\n2 - Aseg\xFAratede
       que se corresponde con tu nombre\n3 - Rellena el formulario. Guarda proyecto
       y haz un commit\n4 - Haz PUSH de la rama a origen para que V\xEDctor pueda
       recibirlo"
-    nombre: 
-    TurnoPreferido: 0
-    Fortalezas: 0
-    DisponibilidadPersonal: 0
-    DisponibilidadEquipo: 0
+    Proyecto: 
+    Tipo: 0
+    DescripcionBreve: 
+    DesarrolloEnSolitario: 0
+    PosiblesColaboraciones: []

@@ -62,5 +62,9 @@ public struct D_SingleTrainee
     
     [Tooltip("¿Cuánto tiempo puedes dedicar a trabajar con más gente de clase si el proyecto es en grupo?")]
     public Availability DisponibilidadEquipo;
+
+    [Tooltip("Escribe aquí cualquier detalle que me falte o que necesites comentar al profesor")]
+    [TextArea(3, 7)]
+    public string NotasParaVictor;
 }
 
