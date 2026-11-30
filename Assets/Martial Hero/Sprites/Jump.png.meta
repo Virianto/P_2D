@@ -34,7 +34,11 @@ TextureImporter:
     heightScale: 0.25
     normalMapFilter: 0
     flipGreenChannel: 0
+<<<<<<< HEAD
   isReadable: 0
+=======
+  isReadable: 1
+>>>>>>> develop
   streamingMipmaps: 0
   streamingMipmapsPriority: 0
   vTOnly: 0

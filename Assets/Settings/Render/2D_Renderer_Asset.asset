@@ -17,7 +17,11 @@ MonoBehaviour:
   m_RendererType: 1
   m_RendererData: {fileID: 0}
   m_RendererDataList:
+<<<<<<< HEAD
   - {fileID: 11400000, guid: 2fc6ff762251f1646bd6645a9bd6a1ff, type: 2}
+=======
+  - {fileID: 11400000, guid: b2cc438308903554b8ea698d40706707, type: 2}
+>>>>>>> develop
   m_DefaultRendererIndex: 0
   m_RequireDepthTexture: 0
   m_RequireOpaqueTexture: 0

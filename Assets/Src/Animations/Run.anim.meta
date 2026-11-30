@@ -1,5 +1,9 @@
 fileFormatVersion: 2
+<<<<<<< HEAD
 guid: e8300220e0d9a2443a705f0d8300a7a3
+=======
+guid: ec233fe4811de434798e9d93f3df9d20
+>>>>>>> develop
 NativeFormatImporter:
   externalObjects: {}
   mainObjectFileID: 7400000

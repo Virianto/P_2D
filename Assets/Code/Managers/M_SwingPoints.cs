@@ -34,6 +34,7 @@ public class M_SwingPoints : MonoBehaviour
         float closestCurrentDistance = Mathf.Infinity;
 
         // Recorrer la lista de TODOS los joints y buscar el más próximo al jugador
+<<<<<<< HEAD
         for (int i = 0; i < allJointsList.Count; ++i)
         {
             float distanceBetweenPlayerAndJoint =
@@ -43,6 +44,17 @@ public class M_SwingPoints : MonoBehaviour
 
             // Si el joint está a una distancia válida para balancearme...
             if (distanceBetweenPlayerAndJoint <= minDistanceToSwing)
+=======
+        for(int i = 0;  i < allJointsList.Count; ++i)
+        {
+            float distanceBetweenPlayerAndJoint = 
+                Vector3.Distance(
+                    player.transform.position, 
+                    allJointsList[i].transform.position);
+
+            // Si el joint está a una distancia válida para balancearme...
+            if(distanceBetweenPlayerAndJoint <= minDistanceToSwing)
+>>>>>>> develop
             {
                 // Si la distancia de este joint es la menor que llevo calculada hasta ahora...
                 if (distanceBetweenPlayerAndJoint < closestCurrentDistance)
@@ -52,7 +64,11 @@ public class M_SwingPoints : MonoBehaviour
                     // Me quedo con el elemento de la lista para conectar al jugador
                     currentClosestJoint = allJointsList[i];
                 }
+<<<<<<< HEAD
             }
+=======
+            }                       
+>>>>>>> develop
         }
     }
 
@@ -74,4 +90,8 @@ public class M_SwingPoints : MonoBehaviour
     }
 
     #endregion
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> develop

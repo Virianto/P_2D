@@ -4,12 +4,20 @@
     "maps": [
         {
             "name": "Gameplay",
+<<<<<<< HEAD
             "id": "be53044d-c2e0-460b-9784-6afa78b39486",
+=======
+            "id": "39473bd8-c114-4c65-aad4-d15003c13ff4",
+>>>>>>> develop
             "actions": [
                 {
                     "name": "Jump",
                     "type": "Button",
+<<<<<<< HEAD
                     "id": "95aed86e-ae5f-4a6a-8ecc-b01879a6e004",
+=======
+                    "id": "60a241a6-3548-4917-9d8b-e2536dec4c61",
+>>>>>>> develop
                     "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
@@ -18,7 +26,11 @@
                 {
                     "name": "Dash",
                     "type": "Button",
+<<<<<<< HEAD
                     "id": "958826d5-ef10-44aa-badf-874478a4798a",
+=======
+                    "id": "69b6cf20-1b21-4d96-8ded-7bee7532b069",
+>>>>>>> develop
                     "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
@@ -27,7 +39,11 @@
                 {
                     "name": "Move",
                     "type": "Value",
+<<<<<<< HEAD
                     "id": "d80a523c-ac4b-46c8-bc07-847cf48a2ff0",
+=======
+                    "id": "f76c8297-c225-40fb-96cc-df2f4ccd0480",
+>>>>>>> develop
                     "expectedControlType": "Axis",
                     "processors": "",
                     "interactions": "",
@@ -36,7 +52,11 @@
                 {
                     "name": "Crouch",
                     "type": "Button",
+<<<<<<< HEAD
                     "id": "595dcdb6-42af-4917-96db-90499a48b00e",
+=======
+                    "id": "495926bc-c435-4c9c-b0f6-69008a956f59",
+>>>>>>> develop
                     "expectedControlType": "",
                     "processors": "",
                     "interactions": "Press(behavior=2)",
@@ -45,6 +65,7 @@
                 {
                     "name": "Swing",
                     "type": "Button",
+<<<<<<< HEAD
                     "id": "24508413-4920-453f-a50d-94f49bc4df02",
                     "expectedControlType": "",
                     "processors": "",
@@ -58,13 +79,23 @@
                     "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
+=======
+                    "id": "e17168ac-1474-4d45-933d-0889cedc64d8",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "Press(behavior=2)",
+>>>>>>> develop
                     "initialStateCheck": false
                 }
             ],
             "bindings": [
                 {
                     "name": "",
+<<<<<<< HEAD
                     "id": "227fd908-57bd-49fb-ac3b-e47c45601db6",
+=======
+                    "id": "8ceeba8f-13cd-47cd-9d6c-1b3102f030c8",
+>>>>>>> develop
                     "path": "<Keyboard>/space",
                     "interactions": "",
                     "processors": "",
@@ -75,8 +106,13 @@
                 },
                 {
                     "name": "",
+<<<<<<< HEAD
                     "id": "fde03129-1dc5-4776-867b-1264309cac25",
                     "path": "<Gamepad>/buttonSouth",
+=======
+                    "id": "8f3d7092-edfa-4b8c-ba89-6c904fe4100a",
+                    "path": "",
+>>>>>>> develop
                     "interactions": "",
                     "processors": "",
                     "groups": ";Consola",
@@ -86,8 +122,13 @@
                 },
                 {
                     "name": "",
+<<<<<<< HEAD
                     "id": "a886b34c-8fa4-4334-a58a-74ca7ca3ae47",
                     "path": "<Keyboard>/z",
+=======
+                    "id": "b9f88944-e95e-46c4-a6c8-7b5478798966",
+                    "path": "<Keyboard>/shift",
+>>>>>>> develop
                     "interactions": "",
                     "processors": "",
                     "groups": ";Teclado y Ratón",
@@ -96,6 +137,7 @@
                     "isPartOfComposite": false
                 },
                 {
+<<<<<<< HEAD
                     "name": "",
                     "id": "b38c0e88-38a9-486c-b106-a9b2bd87f201",
                     "path": "<Gamepad>/leftShoulder",
@@ -109,6 +151,10 @@
                 {
                     "name": "1D Axis",
                     "id": "edce73b5-6435-4354-90ca-07c285c5a110",
+=======
+                    "name": "1D Axis",
+                    "id": "9a710b78-7d38-4ac7-a6e9-aaa5755a8eaa",
+>>>>>>> develop
                     "path": "1DAxis",
                     "interactions": "",
                     "processors": "",
@@ -119,7 +165,11 @@
                 },
                 {
                     "name": "negative",
+<<<<<<< HEAD
                     "id": "70df752c-fcff-467b-ae6d-0ec04e655123",
+=======
+                    "id": "20ee7e18-81af-493d-a649-813e41757323",
+>>>>>>> develop
                     "path": "<Keyboard>/leftArrow",
                     "interactions": "",
                     "processors": "",
@@ -130,7 +180,11 @@
                 },
                 {
                     "name": "positive",
+<<<<<<< HEAD
                     "id": "3e9eb1cd-1ee7-4bec-9414-d25a3a2dd264",
+=======
+                    "id": "58c2ec96-c4e4-48ae-9658-febbb0a2a8df",
+>>>>>>> develop
                     "path": "<Keyboard>/rightArrow",
                     "interactions": "",
                     "processors": "",
@@ -141,7 +195,11 @@
                 },
                 {
                     "name": "1D Axis",
+<<<<<<< HEAD
                     "id": "263c4b65-faac-4926-853d-319341178bb9",
+=======
+                    "id": "f7e70d88-28af-420b-92c9-f71b41e1b96e",
+>>>>>>> develop
                     "path": "1DAxis",
                     "interactions": "",
                     "processors": "",
@@ -152,7 +210,11 @@
                 },
                 {
                     "name": "negative",
+<<<<<<< HEAD
                     "id": "6d634720-e310-4fd3-8239-fafc12978c76",
+=======
+                    "id": "b0e7a122-17e2-408d-8e55-ebd997cb9e18",
+>>>>>>> develop
                     "path": "<Keyboard>/a",
                     "interactions": "",
                     "processors": "",
@@ -163,7 +225,11 @@
                 },
                 {
                     "name": "positive",
+<<<<<<< HEAD
                     "id": "77f0e0ce-3331-4445-bddb-9c3abbdc5e82",
+=======
+                    "id": "bfc74976-9238-45e1-bc6f-2485d5195612",
+>>>>>>> develop
                     "path": "<Keyboard>/d",
                     "interactions": "",
                     "processors": "",
@@ -173,6 +239,7 @@
                     "isPartOfComposite": true
                 },
                 {
+<<<<<<< HEAD
                     "name": "1D Axis",
                     "id": "250e24c0-ca6c-48a0-8033-1ea04555d132",
                     "path": "1DAxis",
@@ -208,6 +275,10 @@
                 {
                     "name": "",
                     "id": "c9f126cc-4510-4ed5-a514-7c19a7c9742c",
+=======
+                    "name": "",
+                    "id": "c4f84273-1b2e-4e0e-87eb-1bec47d7047f",
+>>>>>>> develop
                     "path": "<Keyboard>/s",
                     "interactions": "",
                     "processors": "",
@@ -218,7 +289,11 @@
                 },
                 {
                     "name": "",
+<<<<<<< HEAD
                     "id": "5722996c-5027-4f47-a181-657f8fe8d8d4",
+=======
+                    "id": "3db221d4-c242-4944-a346-f3c711f46317",
+>>>>>>> develop
                     "path": "<Keyboard>/downArrow",
                     "interactions": "",
                     "processors": "",
@@ -229,6 +304,7 @@
                 },
                 {
                     "name": "",
+<<<<<<< HEAD
                     "id": "ad187cc5-ac58-4aac-944f-ea7dfb908f75",
                     "path": "<Gamepad>/dpad/down",
                     "interactions": "Press(behavior=2)",
@@ -243,11 +319,17 @@
                     "id": "a8114ca4-cc1c-4825-b366-8edb5c2578ec",
                     "path": "<Keyboard>/c",
                     "interactions": "Press(behavior=2)",
+=======
+                    "id": "7eec3314-3d44-4180-9424-1c95af18a389",
+                    "path": "<Keyboard>/x",
+                    "interactions": "",
+>>>>>>> develop
                     "processors": "",
                     "groups": ";Teclado y Ratón",
                     "action": "Swing",
                     "isComposite": false,
                     "isPartOfComposite": false
+<<<<<<< HEAD
                 },
                 {
                     "name": "",
@@ -270,6 +352,8 @@
                     "action": "MiddleHit",
                     "isComposite": false,
                     "isPartOfComposite": false
+=======
+>>>>>>> develop
                 }
             ]
         }

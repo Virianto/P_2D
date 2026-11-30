@@ -7,6 +7,7 @@ using UnityEngine.SceneManagement;
 /// </summary>
 public class M_Start : Singleton<M_Start>
 {
+<<<<<<< HEAD
    
     #region ATTRIBUTES
 
@@ -15,11 +16,22 @@ public class M_Start : Singleton<M_Start>
     #endregion
 
 
+=======
+    #region ATTRIBUTES
+
+
+    #endregion
+
+>>>>>>> develop
     #region METHODS
 
     public void SwitchToGameScene()
     {
+<<<<<<< HEAD
         //Accedo a SceneManager y solicito que cargue la escena de juego por índice
+=======
+        // Accedo a SceneManager y solicito que cargue la escena de juego por índice
+>>>>>>> develop
         SceneManager.LoadScene(1);
     }
 
