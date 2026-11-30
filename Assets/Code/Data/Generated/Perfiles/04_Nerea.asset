@@ -17,8 +17,10 @@ MonoBehaviour:
       que se corresponde con tu nombre\n3 - Rellena el formulario. Guarda proyecto
       y haz un commit\n4 - Haz PUSH de la rama a origen para que V\xEDctor pueda
       recibirlo"
-    nombre: 
+    nombre: nerea
     TurnoPreferido: 0
     Fortalezas: 0
-    DisponibilidadPersonal: 0
-    DisponibilidadEquipo: 0
+    DisponibilidadPersonal: 3
+    DisponibilidadEquipo: 3
+    NotasParaVictor: "del 5 al 9 y del 11 al 13 (diciembre) no voy a estar, pero
+      por lo dem\xE1s sin problema"
