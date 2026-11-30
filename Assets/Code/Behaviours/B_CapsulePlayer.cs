@@ -1,5 +1,4 @@
 using System.Collections;
-using UnityEditor.Animations;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -55,6 +54,7 @@ public class B_CapsulePlayer : MonoBehaviour
     void Awake()
     {
         originalXScale = transform.localScale.x;
+        Debug.Log("¡La respuesta está aquí!");
     }
 
     void OnMove(InputValue value)
@@ -70,9 +70,18 @@ public class B_CapsulePlayer : MonoBehaviour
                 originalXScale * facingDirection,
                 transform.localScale.y,
                 transform.localScale.z);
-        }        
+        }    
+        Debug.Log("Esto es demasiado 6_7");
     }
 
+    /// <summary>
+    /// Ojo PEDAZO DE PISTA
+    /// </summary>
+    void Update()
+    {
+        Debug.Log("Esto es demasiado 6_8");
+    }
+    
     void FixedUpdate()
     {
         if (!isDashing && !isSwinging && !isCrouching)
@@ -157,6 +166,20 @@ public class B_CapsulePlayer : MonoBehaviour
         {
             swingPointsManager.DisconnectPlayerFromJoint();
         }        
+    }
+
+    void BooleanQuestion(bool A, bool B)
+    {
+        int result = 0;
+
+        if (A || B)
+        {
+            result = 1;
+        }
+        else
+        {
+            result = -1;
+        }
     }
 
     #endregion
