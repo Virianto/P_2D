@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d179cbc35ef76b244887e12cf24ed36c, type: 3}
+  m_Name: 06_Ainara
+  m_EditorClassIdentifier: Assembly-CSharp::SO_FormularioProyecto
+  proyecto:
+    LEEME_PorFavor: "1 - Lee todos los campos de este formulario\n2 - Aseg\xFAratede
+      que se corresponde con tu nombre\n3 - Rellena el formulario. Guarda proyecto
+      y haz un commit\n4 - Haz PUSH de la rama a origen para que V\xEDctor pueda
+      recibirlo"
+    Proyecto: 
+    Tipo: 0
+    DescripcionBreve: 
+    DesarrolloEnSolitario: 0
+    PosiblesColaboraciones: []
