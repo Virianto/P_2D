@@ -17,8 +17,9 @@ MonoBehaviour:
       que se corresponde con tu nombre\n3 - Rellena el formulario. Guarda proyecto
       y haz un commit\n4 - Haz PUSH de la rama a origen para que V\xEDctor pueda
       recibirlo"
-    nombre: 
-    TurnoPreferido: 0
-    Fortalezas: 0
-    DisponibilidadPersonal: 0
-    DisponibilidadEquipo: 0
+    nombre: Ethan
+    TurnoPreferido: 2
+    Fortalezas: 2
+    DisponibilidadPersonal: 3
+    DisponibilidadEquipo: 2
+    NotasParaVictor: Te quiero ver ver con pelo largo otra vez
