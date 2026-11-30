@@ -17,8 +17,9 @@ MonoBehaviour:
       que se corresponde con tu nombre\n3 - Rellena el formulario. Guarda proyecto
       y haz un commit\n4 - Haz PUSH de la rama a origen para que V\xEDctor pueda
       recibirlo"
-    Proyecto: 
+    Proyecto: Plataformas 2D
     Tipo: 0
-    DescripcionBreve: 
-    DesarrolloEnSolitario: 0
+    DescripcionBreve: "Plataformas 2D sobre peces y gatos con di\xE1logos y misiones "
+    DesarrolloEnSolitario: 1
     PosiblesColaboraciones: []
+    NotasParaVictor: 
