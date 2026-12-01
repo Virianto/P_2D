@@ -17,8 +17,9 @@ MonoBehaviour:
       que se corresponde con tu nombre\n3 - Rellena el formulario. Guarda proyecto
       y haz un commit\n4 - Haz PUSH de la rama a origen para que V\xEDctor pueda
       recibirlo"
-    Proyecto: 
+    Proyecto: Enrique
     Tipo: 0
     DescripcionBreve: 
-    DesarrolloEnSolitario: 0
+    DesarrolloEnSolitario: 1
     PosiblesColaboraciones: []
+    NotasParaVictor: "Todav\xEDa no tengo nada decidido. Lo siento!"

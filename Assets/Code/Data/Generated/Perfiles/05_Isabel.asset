@@ -17,8 +17,12 @@ MonoBehaviour:
       que se corresponde con tu nombre\n3 - Rellena el formulario. Guarda proyecto
       y haz un commit\n4 - Haz PUSH de la rama a origen para que V\xEDctor pueda
       recibirlo"
-    nombre: 
-    TurnoPreferido: 0
+    nombre: Isabel
+    TurnoPreferido: 2
     Fortalezas: 0
     DisponibilidadPersonal: 0
     DisponibilidadEquipo: 0
+    NotasParaVictor: "Vendr\xE9 a clase todos los d\xEDas como m\xEDnimo hasta tener
+      mi pc arreglado ya que en casa no tengo manera de trabajar en ello. Una vez
+      lo tenga, mi disponibilidad es total, pero hasta entonces mi disponibilidad
+      fuera de clase es ninguna dado que no tengo ordenador."

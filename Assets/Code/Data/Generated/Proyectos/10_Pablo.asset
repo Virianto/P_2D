@@ -17,8 +17,15 @@ MonoBehaviour:
       que se corresponde con tu nombre\n3 - Rellena el formulario. Guarda proyecto
       y haz un commit\n4 - Haz PUSH de la rama a origen para que V\xEDctor pueda
       recibirlo"
-    Proyecto: 
+    Proyecto: HELENA
     Tipo: 0
-    DescripcionBreve: 
-    DesarrolloEnSolitario: 0
+    DescripcionBreve: "Un juego estilo Metroidvania en la que Helena, despu\xE9s
+      de heredar una reliquia familiar, se ver\xE1 envuelta en una aventura para
+      poder conocer el paradero de uno de sus familiares. Combina plataformeo y combates
+      que ir\xE1n desbloqueando mec\xE1nicas nuevas para aumentar la jugabilidad
+      y desbloquear zonas previemente \"bloqueadas\". "
+    DesarrolloEnSolitario: 1
     PosiblesColaboraciones: []
+    NotasParaVictor: "Juegos en los que me baso ser\xEDan: Hollow Knight, Metroid
+      Dread o Castlevania Simphony of the Night. No tendr\xEDa ning\xFAn problema
+      en revisar alg\xFAn fleco o fallo que le puedas ver :)"

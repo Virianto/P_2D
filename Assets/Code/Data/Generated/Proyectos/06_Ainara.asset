@@ -17,8 +17,11 @@ MonoBehaviour:
       que se corresponde con tu nombre\n3 - Rellena el formulario. Guarda proyecto
       y haz un commit\n4 - Haz PUSH de la rama a origen para que V\xEDctor pueda
       recibirlo"
-    Proyecto: 
+    Proyecto: The Last Scroll
     Tipo: 0
-    DescripcionBreve: 
+    DescripcionBreve: Shooter en primera persona con un toque surrealista y mecanicas
+      originales.
     DesarrolloEnSolitario: 0
-    PosiblesColaboraciones: []
+    PosiblesColaboraciones:
+    - Frank
+    NotasParaVictor: 
